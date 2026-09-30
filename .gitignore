@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.wav
+*.srt
+transcript.txt
+.DS_Store
+downloads/
+.env
