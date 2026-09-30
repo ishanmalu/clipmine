@@ -2,5 +2,7 @@
 # browser's TLS fingerprint, and curl_cffi is what supplies it.
 yt-dlp[default,curl-cffi]>=2026.8.19
 faster-whisper>=1.2.1
+# av 19 dropped open(metadata_errors=...), which faster-whisper 1.2.1 still passes.
+av<19
 flask>=3.0
 anthropic>=0.40
